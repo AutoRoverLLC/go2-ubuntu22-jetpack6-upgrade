@@ -1,0 +1,38 @@
+═══════════════════════════════════════════════════════════════
+  CONNECT JETSON USB TO VM
+═══════════════════════════════════════════════════════════════
+
+✓ Jetson is in recovery mode on host (ID 0955:7323)
+✓ USB filter is configured on VM
+✓ Ready to pass through to VM!
+
+STEPS TO CONNECT:
+────────────────────────────────────────────────────────────────
+
+1. Look at the VirtualBox VM window (Ubuntu-22.04-SDK-Manager)
+
+2. At the TOP of the window, click: Devices → USB
+
+3. You should see: "NVIDIA Corp. APX [0955:7323]"
+
+4. CLICK on it to check/enable it
+
+5. The checkmark means it's connected to the VM
+
+6. In the VM terminal, verify:
+   lsusb | grep NVIDIA
+
+   You should see: "Bus XXX Device XXX: ID 0955:7323 NVIDIA Corp."
+
+═══════════════════════════════════════════════════════════════
+
+IMPORTANT:
+- Once connected to VM, your laptop loses USB access
+- The Jetson is ONLY accessible by the VM
+- SDK Manager in the VM can now detect it
+
+═══════════════════════════════════════════════════════════════
+
+After connecting, SDK Manager should show the Jetson device!
+
+═══════════════════════════════════════════════════════════════

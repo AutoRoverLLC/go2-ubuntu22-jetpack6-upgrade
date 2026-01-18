@@ -1,0 +1,24 @@
+# Large files
+*.iso
+*.deb
+*.img
+*.tar.gz
+*.tbz2
+*.zip
+
+# JetPack download folder (large binaries)
+jetpack_download/
+jetpack6/
+
+# Backup folders
+backups/
+
+# VM shared folder
+vm_shared/
+
+# Log files (keep notes but not raw logs)
+*.log
+
+# Temp files
+*.tmp
+*~

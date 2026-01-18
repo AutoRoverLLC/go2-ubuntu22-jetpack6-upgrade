@@ -1,0 +1,12 @@
+# In the VM terminal, run this one-liner to install SDK Manager:
+
+wget https://developer.nvidia.com/downloads/sdkmanager-2.4.0-12101_amd64.deb && sudo apt update && sudo apt install -y ./sdkmanager_2.4.0-12101_amd64.deb && sdkmanager
+
+# Or if that fails, run these commands one by one:
+
+sudo apt update
+sudo apt install -y wget
+cd ~
+wget https://developer.nvidia.com/downloads/sdkmanager-2.4.0-12101_amd64.deb
+sudo apt install ./sdkmanager_2.4.0-12101_amd64.deb
+sdkmanager

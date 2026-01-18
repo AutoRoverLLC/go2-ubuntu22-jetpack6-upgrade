@@ -1,0 +1,43 @@
+═══════════════════════════════════════════════════════════════
+  SDK MANAGER INSTALLATION IN VM - STEP BY STEP
+═══════════════════════════════════════════════════════════════
+
+OPTION 1: Download from Browser in VM (RECOMMENDED)
+────────────────────────────────────────────────────────────────
+
+1. In the VM, open Firefox
+2. Go to: https://developer.nvidia.com/sdk-manager
+3. Click "Download SDK Manager"
+4. Log in with NVIDIA Developer account
+5. Download the .deb file (should go to ~/Downloads/)
+6. Open Terminal and run:
+   cd ~/Downloads
+   sudo apt install ./sdkmanager*.deb
+   sdkmanager
+
+
+OPTION 2: Try Direct Download (May require login)
+────────────────────────────────────────────────────────────────
+
+Paste this into VM terminal:
+
+wget --content-disposition https://developer.nvidia.com/downloads/embedded/l4t/r36_release_v4.0/release/sdkmanager_2.2.0-11889_amd64.deb
+sudo apt install -y ./sdkmanager_2.2.0-11889_amd64.deb
+sdkmanager
+
+
+OPTION 3: Install from Snap Store
+────────────────────────────────────────────────────────────────
+
+sudo snap install sdkmanager --classic
+sdkmanager
+
+═══════════════════════════════════════════════════════════════
+
+After SDK Manager opens:
+- Log in with NVIDIA Developer account
+- Select "Jetson" product
+- You should see JetPack 6.2.1 available
+- DON'T flash yet - just verify it launches
+
+═══════════════════════════════════════════════════════════════

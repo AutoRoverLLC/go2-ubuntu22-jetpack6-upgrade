@@ -1,0 +1,25 @@
+═══════════════════════════════════════════════════════════════
+  INSTALL SDK MANAGER FROM SHARED FOLDER
+═══════════════════════════════════════════════════════════════
+
+✓ SDK Manager 2.4.0 is ready in a shared folder!
+
+COPY THIS INTO THE VM TERMINAL:
+────────────────────────────────────────────────────────────────
+
+sudo mkdir -p /mnt/host_shared
+sudo mount -t vboxsf host_shared /mnt/host_shared
+sudo apt install -y /mnt/host_shared/sdkmanager_2.4.0-13235_amd64.deb
+sdkmanager
+
+═══════════════════════════════════════════════════════════════
+
+This will:
+1. Create mount point
+2. Mount the shared folder from your host
+3. Install SDK Manager 2.4.0
+4. Launch SDK Manager
+
+Password when prompted: 123
+
+═══════════════════════════════════════════════════════════════

@@ -1,0 +1,45 @@
+═══════════════════════════════════════════════════════════════
+  USB PERMISSION FIX REQUIRED
+═══════════════════════════════════════════════════════════════
+
+The Error You Saw:
+──────────────────────────────────────────────────────────────
+"VirtualBox is not currently allowed to access USB devices"
+Result Code: NS_ERROR_FAILURE (0x80004005)
+
+The Problem:
+──────────────────────────────────────────────────────────────
+You ARE in the vboxusers group, but your current login session
+doesn't have the updated permissions yet.
+
+The Solution:
+──────────────────────────────────────────────────────────────
+✓ VM has been saved (you won't lose progress)
+✓ Log out and log back in (or reboot)
+✓ Run the resume script to continue
+
+═══════════════════════════════════════════════════════════════
+  AFTER YOU LOG BACK IN:
+═══════════════════════════════════════════════════════════════
+
+Option 1: Run the script
+────────────────────────────────────────────────────────────────
+cd ~/go2_update_ubuntu
+./AFTER_RELOGIN.sh
+
+
+Option 2: Manual steps
+────────────────────────────────────────────────────────────────
+# Unload KVM
+sudo modprobe -r kvm_intel kvm
+
+# Restore the VM
+VBoxManage startvm "Ubuntu-22.04-SDK-Manager" --type gui
+
+# Then: Devices → USB → NVIDIA Corp. APX [0955:7323]
+
+═══════════════════════════════════════════════════════════════
+
+Everything is ready - just need to log out and back in!
+
+═══════════════════════════════════════════════════════════════

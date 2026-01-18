@@ -1,0 +1,16 @@
+═══════════════════════════════════════════════════════════════
+  QUICK SETUP: Enable SSH in VM (Then I Can Do The Rest!)
+═══════════════════════════════════════════════════════════════
+
+In the VM window, open Terminal (Ctrl+Alt+T) and paste this:
+
+sudo apt update && sudo apt install -y openssh-server && sudo systemctl enable --now ssh && echo "SSH Ready! IP: $(hostname -I)"
+
+Then tell me the IP address that appears!
+
+═══════════════════════════════════════════════════════════════
+
+ALTERNATIVE: If Ubuntu installation isn't complete yet, just tell me
+when you see the desktop and I'll guide you step by step.
+
+═══════════════════════════════════════════════════════════════

@@ -1,0 +1,16 @@
+═══════════════════════════════════════════════════════════════
+  COPY THIS INTO THE VM TERMINAL (All at once)
+═══════════════════════════════════════════════════════════════
+
+cd ~ && wget https://developer.nvidia.com/downloads/embedded/l4t/r36_release_v4.0/sdkmanager_2.2.0-11889_amd64.deb -O sdkmanager.deb && sudo apt install -y ./sdkmanager.deb && sdkmanager
+
+═══════════════════════════════════════════════════════════════
+
+This will:
+1. Download SDK Manager 2.2.0 (compatible with JetPack 6.2.1)
+2. Install it
+3. Launch SDK Manager
+
+Once SDK Manager opens, log in with your NVIDIA Developer account.
+
+═══════════════════════════════════════════════════════════════
